@@ -1,0 +1,8 @@
+{
+  "name": "Artesã de Valor",
+  "description": "Plataforma completa para artesãs: precificação estratégica, guia de branding no Instagram e plano de ação diário para vendas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
